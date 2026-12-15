@@ -1,0 +1,12 @@
+agent:
+  max_reasoning_rounds: 6
+  max_evidence_calls: 12
+  hypothesis_min_size: 3
+  min_history_samples: 30
+  historical_k: 50
+  opportunity_cost: false
+mobility:
+  speed_mps: {low: 2.5, base: 3.5, high: 5.0}
+  service_time_s: {low: 30, base: 60, high: 120}
+  route_factor: {low: 1.05, base: 1.25, high: 1.55}
+  provenance: scenario_defaults

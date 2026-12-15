@@ -1,0 +1,15 @@
+model: mrgrp
+path: B
+epochs: 8
+patience: 9
+route_supervision: official
+weight_decay: 1.0e-05
+grad_clip: 1.0
+lr_gamma: 0.9
+eta_weight: 0.1
+hidden_size: 256
+mr_layers: 3
+mr_feedforward: 64
+lr: 0.0001
+batch_size: 8
+path_a_loss: official_probability_ce
