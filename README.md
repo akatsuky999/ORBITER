@@ -29,7 +29,7 @@ python -m pip install -r requirements.txt
 
 ## Datasets
 
-We use the pickup subset (LaDe-P) of [LaDe on Hugging Face](https://huggingface.co/datasets/Cainiao-AI/LaDe).
+We use [LaDe on Hugging Face](https://huggingface.co/datasets/Cainiao-AI/LaDe).
 
 ## Acknowledgments
 
